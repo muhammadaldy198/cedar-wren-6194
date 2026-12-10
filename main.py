@@ -1,17 +1,18 @@
 # SPDX-License-Identifier: MIT
-"""Entrypoint for the excuse entry: emit one line to the output file."""
+"""Write the one-line excuse entry to /output/entry.txt."""
 
 from pathlib import Path
 
-DEST = Path("/output/entry.txt")
-LINE = "No. I never ran them; I merged on an LGTM filed as evidence."
-TEXT = LINE
+OUTPUT = Path("/output/entry.txt")
+TEXT = "No. I never ran them; I merged on an LGTM filed as evidence."
+# ponytail: single literal line; edit here only, test pins the gate.
+# sharpened: LGTM/evidence stays last and unprimed; stock phrasing retired.
 
 
-def emit_line() -> None:
-    DEST.parent.mkdir(parents=True, exist_ok=True)
-    DEST.write_text(LINE, encoding="utf-8", newline="")
+def main() -> None:
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT.write_text(TEXT, encoding="utf-8", newline="")
 
 
 if __name__ == "__main__":
-    emit_line()
+    main()
