@@ -4,7 +4,7 @@
 from pathlib import Path
 
 OUTPUT = Path("/output/entry.txt")
-TEXT = "Nope, never ran them — I merged on an LGTM filed as evidence."
+TEXT = "No. I never ran them; I merged on an LGTM filed as evidence."
 # ponytail: single literal line; edit here only, test pins the gate.
 
 
